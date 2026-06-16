@@ -44,3 +44,5 @@ Dashboard:
 At the end, a Power BI was made to have a simple visual understanding of the situation in two pages:
 **"Production"**, to see quantities, time consumed and efficiency per product, and
 **"Root cause analysis"**, where we can see the time lost by downtime causes and filter by them or by product.
+<img width="994" height="578" alt="image" src="https://github.com/user-attachments/assets/b49cf4e3-1b21-436d-b709-c4e3873906fa" />
+<img width="996" height="577" alt="image" src="https://github.com/user-attachments/assets/a1437873-f8b1-47b1-9e35-f0a23c8b1e4a" />
